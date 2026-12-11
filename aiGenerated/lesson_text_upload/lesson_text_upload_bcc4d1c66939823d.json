@@ -1,0 +1,19 @@
+{
+  "taskType": "lesson_text_upload",
+  "requestId": "lesson_text_upload_bcc4d1c66939823d",
+  "version": "1.0",
+  "source": "chatgpt",
+  "status": "completed",
+  "input": {
+    "publisher": "南一",
+    "grade": "4年級",
+    "semester": "下學期",
+    "lesson": "第3課",
+    "title": "舞吧！小飛魚"
+  },
+  "data": {
+    "targetPath": "lessonText/南一_4年級_下學期_第3課.json",
+    "action": "created"
+  },
+  "createdAt": "2026-12-11T01:10:50.394Z"
+}

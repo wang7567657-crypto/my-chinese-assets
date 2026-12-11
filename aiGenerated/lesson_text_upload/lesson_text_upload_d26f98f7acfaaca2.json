@@ -1,0 +1,19 @@
+{
+  "taskType": "lesson_text_upload",
+  "requestId": "lesson_text_upload_d26f98f7acfaaca2",
+  "version": "1.0",
+  "source": "chatgpt",
+  "status": "completed",
+  "input": {
+    "publisher": "南一",
+    "grade": "4年級",
+    "semester": "下學期",
+    "lesson": "第4課",
+    "title": "蝶之生　山鷹"
+  },
+  "data": {
+    "targetPath": "lessonText/南一_4年級_下學期_第4課.json",
+    "action": "created"
+  },
+  "createdAt": "2026-12-11T01:10:50.394Z"
+}

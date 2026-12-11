@@ -1,0 +1,19 @@
+{
+  "taskType": "lesson_text_upload",
+  "requestId": "lesson_text_upload_f973026b3678a024",
+  "version": "1.0",
+  "source": "chatgpt",
+  "status": "completed",
+  "input": {
+    "publisher": "南一",
+    "grade": "4年級",
+    "semester": "下學期",
+    "lesson": "第2課",
+    "title": "看戲　何元亨"
+  },
+  "data": {
+    "targetPath": "lessonText/南一_4年級_下學期_第2課.json",
+    "action": "created"
+  },
+  "createdAt": "2026-12-11T01:10:50.394Z"
+}
